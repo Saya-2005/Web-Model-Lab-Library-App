@@ -1,0 +1,59 @@
+:root {
+  --color-background: #f4ecdf;
+  --color-surface: #fffaf2;
+  --color-text: #2b312f;
+  --color-heading: #14211d;
+  --color-muted: #66706b;
+  --font-body: "Segoe UI", "Trebuchet MS", sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(232, 155, 87, 0.28), transparent 28%),
+    radial-gradient(circle at top right, rgba(64, 145, 118, 0.18), transparent 26%),
+    linear-gradient(180deg, #f8f0e4 0%, #f4ecdf 40%, #efe6d8 100%);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(rgba(20, 33, 29, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 33, 29, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: radial-gradient(circle at center, black 40%, transparent 85%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+strong {
+  color: var(--color-heading);
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
